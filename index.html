@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lighthouse Arts University</title>
+  <link rel="stylesheet" href="./css/style.css" />
+  <script defer src="./js/script.js"></script>
+</head>
+<body>
+  <header class="main-header">
+    <div class="logo-section">
+      <img src="images/logo.png" alt="College Logo" class="logo" />
+      <h1>LIGHTHOUSE ARTS UNIVERSITY</h1>
+      <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    </div>
+    <nav class="sub-navbar">
+      <ul id="nav-links">
+        <li class="dropdown">
+          <button class="dropbtn">Academic</button>
+          <div class="dropdown-content">
+            <a href="#" onclick="showBlog('ug')">UG</a>
+            <a href="#" onclick="showBlog('graduate')">Graduate</a>
+            <a href="#" onclick="showBlog('online')">Online</a>
+          </div>
+        </li>
+        <li class="dropdown">
+          <button class="dropbtn">Admissions</button>
+          <div class="dropdown-content">
+            <a href="#" onclick="showBlog('apply')">Apply for Free</a>
+            <a href="#" onclick="showBlog('requirements')">Admission Requirements</a>
+            <a href="#" onclick="showBlog('admissions-ug')">UG Admissions</a>
+            <a href="#" onclick="showBlog('admissions-graduate')">Graduate Admissions</a>
+            <a href="#" onclick="showBlog('admissions-online')">Online Admissions</a>
+          </div>
+        </li>
+        <li class="dropdown">
+          <button class="dropbtn">Student Life</button>
+          <div class="dropdown-content">
+            <a href="#" onclick="showBlog('life')">Life at College</a>
+            <a href="#" onclick="showBlog('students')">Students</a>
+            <a href="#" onclick="showBlog('activities')">Activities & Organisation</a>
+            <a href="#" onclick="showBlog('life-ug')">UG Student Life</a>
+            <a href="#" onclick="showBlog('life-graduate')">Graduate Student Life</a>
+            <a href="#" onclick="showBlog('life-online')">Online Student Life</a>
+          </div>
+        </li>
+        <li class="dropdown">
+          <button class="dropbtn">Alumni & Giving</button>
+          <div class="dropdown-content">
+            <a href="#" onclick="showBlog('alumni')">Alumni</a>
+            <a href="#" onclick="showBlog('giving')">Giving</a>
+            <a href="#" onclick="showBlog('alumni-ug')">UG Alumni</a>
+            <a href="#" onclick="showBlog('alumni-graduate')">Graduate Alumni</a>
+            <a href="#" onclick="showBlog('alumni-online')">Online Alumni</a>
+          </div>
+        </li>
+        <li class="dropdown">
+          <button class="dropbtn">About</button>
+          <div class="dropdown-content">
+            <a href="#" onclick="showBlog('why')">Why College</a>
+            <a href="#" onclick="showBlog('service')">Our Service</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="image-section">
+    <img src="images/cover.jpg" alt="College" />
+    <div class="overlay"></div>
+    <div class="image-content">
+      <h1>Your Canvas. Our Journey.</h1>
+      <p>Learn. Create. Inspire.</p>
+      <p>Welcome to Lighthouse Arts University.</p>
+    </div>
+  </section>
+
+  <section class="info-section">
+    <div class="info-text">
+      <h2>"Your Creative Future Starts Here"</h2>
+      <p>Discover the energy of campus life — schedule a visit and experience it firsthand. Ready to take the leap? Apply online in just a few clicks. Still exploring your options? Request information tailored to your goals and passions. At Lighthouse Arts University, your journey begins now.</p>
+    </div>
+    <div class="info-actions">
+      <button>Schedule a Visit</button>
+      <button>Apply Online Now</button>
+      <button>Request Info</button>
+    </div>
+  </section>
+
+  <section class="study-section">
+    <div class="study-left">
+      <button>UG Program</button>
+      <button>Graduate Program</button>
+      <button>Online Program</button>
+    </div>
+    <div class="study-center">
+      <h2><span id="counter">0</span>+ Major & Minor</h2>
+    </div>
+    <div class="study-right">
+      <img src="images/info.jpg" alt="Study" />
+    </div>
+  </section>
+
+  <section class="sports-section">
+    <h2>Sports & Activities</h2>
+    <p>75% of students play sports</p>
+    <p>30+ clubs & organisations</p>
+  </section>
+
+  <section class="news-section">
+    <div class="news-left">
+      <img src="images/new.jpg" alt="Event" />
+    </div>
+    <div class="news-right"><br><br><br>
+      <h2>Upcoming Events</h2>
+      <ul>
+        <br><br>
+        <li>🎓 Orientation Day - Jan 2</li>
+        <li>📣 Hackathon 2025 - Mar 2</li>
+          <li>🎨 Fine Arts Exhibition-Apr 17</li>
+        <li>🎭 Theatre Fest: "Echoes on Stage"-Jun 15</li>
+        <li>🖥️ Digital Arts & Media Workshop -Dec 21</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="blog-view" class="blog-section" style="display: none;">
+    <div class="blog-header">
+      <img id="blog-image" src="" alt="Blog Image" />
+      <div class="blog-title-overlay">
+        <h2 id="blog-title">Blog Title</h2>
+      </div>
+    </div>
+    <div class="blog-content">
+      <div id="blog-text">Blog content goes here.</div>
+      <button onclick="returnToHome()">Return to Home</button>
+    </div>
+  </section>
+
+  <footer class="footer">
+  <div class="footer-left">
+    <img src="./images/logo.png" alt="College Logo" class="footer-logo" />
+    <h2>LIGHTHOUSE ARTS UNIVERSITY</h2>
+  </div>
+
+  <div class="footer-right">
+    <h3>Contact Us</h3>
+    <p>Email: info@lighthousearts.edu</p>
+    <p>Phone: +91-98765-43210</p>
+    <p>Address: 123 Art Street, City Name, State</p>
+  </div>
+</footer>
+</body>
+</html>

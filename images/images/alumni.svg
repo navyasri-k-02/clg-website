@@ -1,0 +1,22 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad8" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#feca57;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff9ff3;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#grad8)"/>
+  <rect x="80" y="140" width="640" height="320" fill="#ffffff" opacity="0.95" rx="15"/>
+  <text x="400" y="200" font-family="Arial, sans-serif" font-size="42" font-weight="bold" text-anchor="middle" fill="#2c3e50">Our Alumni</text>
+  <text x="400" y="240" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#34495e">Changing the World Through Art</text>
+  <text x="400" y="280" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#7f8c8d">95% Employment Rate • Global Impact</text>
+  <rect x="150" y="320" width="120" height="80" fill="#feca57" opacity="0.3" rx="10"/>
+  <text x="210" y="350" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#2c3e50">Film &amp; Media</text>
+  <text x="210" y="370" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#2c3e50">Professionals</text>
+  <rect x="340" y="320" width="120" height="80" fill="#feca57" opacity="0.3" rx="10"/>
+  <text x="400" y="350" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#2c3e50">Gallery &amp;</text>
+  <text x="400" y="370" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#2c3e50">Museum Leaders</text>
+  <rect x="530" y="320" width="120" height="80" fill="#feca57" opacity="0.3" rx="10"/>
+  <text x="590" y="350" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#2c3e50">Creative</text>
+  <text x="590" y="370" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#2c3e50">Entrepreneurs</text>
+</svg>

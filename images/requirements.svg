@@ -1,0 +1,21 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffa726;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff7043;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#grad4)"/>
+  <rect x="80" y="120" width="640" height="360" fill="#ffffff" opacity="0.95" rx="15"/>
+  <text x="400" y="180" font-family="Arial, sans-serif" font-size="42" font-weight="bold" text-anchor="middle" fill="#2c3e50">Admission Requirements</text>
+  <text x="400" y="220" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#34495e">Academic Excellence • Creative Portfolio • Personal Statement</text>
+  <rect x="150" y="260" width="120" height="80" fill="#ffa726" opacity="0.3" rx="10"/>
+  <text x="210" y="290" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#2c3e50">Transcripts</text>
+  <text x="210" y="310" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#2c3e50">& GPA</text>
+  <rect x="340" y="260" width="120" height="80" fill="#ffa726" opacity="0.3" rx="10"/>
+  <text x="400" y="290" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#2c3e50">Creative</text>
+  <text x="400" y="310" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#2c3e50">Portfolio</text>
+  <rect x="530" y="260" width="120" height="80" fill="#ffa726" opacity="0.3" rx="10"/>
+  <text x="590" y="290" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#2c3e50">Letters of</text>
+  <text x="590" y="310" font-family="Arial, sans-serif" font-size="14" text-anchor="middle" fill="#2c3e50">Recommendation</text>
+</svg>

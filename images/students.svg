@@ -1,0 +1,17 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d2d3;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#54a0ff;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#grad6)"/>
+  <rect x="80" y="150" width="640" height="300" fill="#ffffff" opacity="0.95" rx="15"/>
+  <text x="400" y="220" font-family="Arial, sans-serif" font-size="42" font-weight="bold" text-anchor="middle" fill="#2c3e50">Our Students</text>
+  <text x="400" y="260" font-family="Arial, sans-serif" font-size="22" text-anchor="middle" fill="#34495e">Diverse • Talented • Inspiring</text>
+  <circle cx="250" cy="340" r="30" fill="#00d2d3" opacity="0.7"/>
+  <circle cx="350" cy="340" r="30" fill="#54a0ff" opacity="0.7"/>
+  <circle cx="450" cy="340" r="30" fill="#5f27cd" opacity="0.7"/>
+  <circle cx="550" cy="340" r="30" fill="#ff9ff3" opacity="0.7"/>
+  <text x="400" y="400" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#7f8c8d">From 50 states and 35 countries</text>
+</svg>
